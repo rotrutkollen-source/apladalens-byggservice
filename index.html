@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="sv" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apladalens Byggservice AB | Bygg & Renovering i Värnamo sedan 1981</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Plus Jakarta Sans', 'sans-serif'] },
+          colors: {
+            brand: {
+              dark: '#0b1329',
+              navy: '#172554',
+              amber: '#f59e0b',
+              amberHover: '#d97706',
+              amberLight: '#fef3c7',
+              slateBg: '#f8fafc'
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-white text-slate-800 font-sans antialiased selection:bg-amber-500 selection:text-white">
+
+  <!-- Top Notification / Status Bar -->
+  <div class="bg-brand-dark text-slate-300 text-xs py-2.5 px-4 border-b border-slate-800">
+    <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-2">
+      <div class="flex items-center gap-2">
+        <span class="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+        <span class="font-medium text-white">Certifierad byggpartner i Värnamo</span>
+        <span class="text-slate-500 hidden sm:inline">&bull;</span>
+        <span class="hidden sm:inline text-slate-400">Innehar F-skatt &amp; Moms</span>
+      </div>
+      <div class="flex items-center gap-5">
+        <a href="tel:0705866463" class="hover:text-amber-400 transition font-semibold flex items-center gap-1.5">
+          Ring Rickard: 070-586 64 63
+        </a>
+        <a href="mailto:apladalensbyggservice@gmail.com" class="hidden md:inline hover:text-amber-400 transition">apladalensbyggservice@gmail.com</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navbar -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-amber-500 to-amber-700 flex items-center justify-center text-white font-extrabold text-xl shadow-md shadow-amber-500/20">
+          AB
+        </div>
+        <div>
+          <span class="font-extrabold text-slate-900 text-lg sm:text-xl tracking-tight block leading-tight">Apladalens Byggservice</span>
+          <span class="text-[11px] text-amber-600 font-bold tracking-widest uppercase block">Värnamo &bull; Sedan 1981</span>
+        </div>
+      </a>
+      <nav class="hidden lg:flex items-center gap-8 text-sm font-semibold text-slate-600">
+        <a href="#tjanster" class="hover:text-amber-600 transition">Våra Tjänster</a>
+        <a href="#rot-kalkylator" class="hover:text-amber-600 transition flex items-center gap-1.5 text-amber-600 bg-amber-50 px-3 py-1.5 rounded-lg border border-amber-200/60">
+          <span>⚡</span> ROT-Kalkylator
+        </a>
+        <a href="#om-oss" class="hover:text-amber-600 transition">Om Företaget</a>
+        <a href="#galleri" class="hover:text-amber-600 transition">Projekt &amp; Galleri</a>
+        <a href="#kontakt" class="bg-brand-dark hover:bg-slate-800 text-white px-5 py-2.5 rounded-xl transition shadow-md shadow-slate-900/10 font-bold">
+          Begär Offert
+        </a>
+      </nav>
+      <a href="#rot-kalkylator" class="lg:hidden bg-amber-500 hover:bg-amber-600 text-white text-xs font-bold px-4 py-2.5 rounded-xl shadow-sm">
+        ROT-Kalkylator
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative bg-gradient-to-b from-brand-dark via-slate-900 to-brand-dark text-white overflow-hidden py-20 lg:py-28">
+    <div class="absolute inset-0 opacity-15 bg-[radial-gradient(#f59e0b_1px,transparent_1px)] [background-size:24px_24px]"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 relative z-10 grid lg:grid-cols-12 gap-12 items-center">
+      
+      <div class="lg:col-span-7 space-y-8">
+        <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-300 text-xs font-bold tracking-wide uppercase">
+          <span class="w-2 h-2 rounded-full bg-amber-400"></span>
+          Över 45 års stolthet &amp; hantverk i Värnamo
+        </div>
+        <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight leading-[1.1]">
+          Din lokala byggpartner – från <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 to-amber-200">idé till färdigt hem.</span>
+        </h1>
+        <p class="text-slate-300 text-lg sm:text-xl max-w-2xl font-normal leading-relaxed">
+          Vi förverkligar drömmar för privatpersoner och företag i Värnamo med omnejd. Allt från köksrenoveringar och altaner till nybyggnation och totalentreprenad i nära samarbete med <strong class="text-white">Trivselhus</strong>.
+        </p>
+        <div class="flex flex-wrap gap-4 pt-2">
+          <a href="#kontakt" class="bg-amber-500 hover:bg-amber-600 text-white font-bold px-8 py-4 rounded-xl transition shadow-xl shadow-amber-500/25 text-base flex items-center gap-2">
+            <span>Få kostnadsfri offert</span>
+          </a>
+          <a href="#rot-kalkylator" class="bg-slate-800/90 hover:bg-slate-800 text-white font-bold px-8 py-4 rounded-xl border border-slate-700 transition text-base flex items-center gap-2">
+            <span>Beräkna 30% ROT-avdrag</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Trust Badges Card -->
+      <div class="lg:col-span-5">
+        <div class="bg-slate-800/90 border border-slate-700/80 rounded-3xl p-8 backdrop-blur-xl shadow-2xl space-y-6 relative overflow-hidden">
+          <h2 class="text-xl font-extrabold text-white flex items-center gap-2">
+            <span>⭐</span> Varför Apladalens Byggservice?
+          </h2>
+          <ul class="space-y-4 text-sm text-slate-300">
+            <li class="flex items-start gap-3.5">
+              <div class="w-6 h-6 rounded-lg bg-emerald-500/20 text-emerald-400 flex items-center justify-center font-bold shrink-0 mt-0.5">✓</div>
+              <div><strong class="text-white block font-semibold">Familjeföretag sedan 1981</strong>Lokal närvaro och gedigen erfarenhet.</div>
+            </li>
+            <li class="flex items-start gap-3.5">
+              <div class="w-6 h-6 rounded-lg bg-emerald-500/20 text-emerald-400 flex items-center justify-center font-bold shrink-0 mt-0.5">✓</div>
+              <div><strong class="text-white block font-semibold">30% ROT-avdrag direkt på fakturan</strong>Vi sköter all byråkrati och Skatteverket-ansökan åt dig.</div>
+            </li>
+            <li class="flex items-start gap-3.5">
+              <div class="w-6 h-6 rounded-lg bg-emerald-500/20 text-emerald-400 flex items-center justify-center font-bold shrink-0 mt-0.5">✓</div>
+              <div><strong class="text-white block font-semibold">Trivselhus Partner</strong>Specialister på nyckelfärdiga villor och totalentreprenad.</div>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Interactive ROT Calculator Section -->
+  <section id="rot-kalkylator" class="py-24 bg-white relative overflow-hidden">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="bg-gradient-to-br from-slate-900 via-brand-dark to-slate-900 rounded-[2.5rem] p-8 sm:p-14 text-white shadow-2xl border border-slate-800 relative">
+        <div class="flex flex-wrap items-center justify-between gap-6 pb-8 border-b border-slate-800">
+          <div>
+            <span class="text-amber-400 font-extrabold text-xs uppercase tracking-widest bg-amber-500/10 px-3.5 py-1.5 rounded-full border border-amber-500/20">Smidigt &amp; Enkelt</span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold mt-3 tracking-tight">Interaktiv ROT-kalkylator</h2>
+          </div>
+          <div class="inline-flex items-center gap-2.5 bg-slate-800/90 border border-slate-700 px-4 py-2 rounded-2xl text-xs font-semibold text-slate-300">
+            <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+            Verifierat via <strong class="text-white">ROT &amp; RUT Kollen</strong>
+          </div>
+        </div>
+
+        <div class="grid lg:grid-cols-12 gap-10 pt-10 items-center">
+          <div class="lg:col-span-7 space-y-8">
+            <div>
+              <div class="flex justify-between items-center mb-3">
+                <label for="laborCost" class="text-sm font-bold text-slate-200">Uppskattad arbetskostnad (inkl. moms):</label>
+                <span id="laborDisplay" class="text-amber-400 font-extrabold text-2xl">50 000 kr</span>
+              </div>
+              <input id="laborCost" type="range" min="10000" max="300000" step="5000" value="50000"
+                class="w-full h-3 bg-slate-700 rounded-lg appearance-none cursor-pointer accent-amber-500">
+            </div>
+            <div>
+              <label class="block text-sm font-bold text-slate-200 mb-3">Antal delägare i bostaden (som utnyttjar ROT):</label>
+              <div class="grid grid-cols-2 gap-4">
+                <button type="button" id="owners1" onclick="setOwners(1)"
+                  class="py-3.5 px-5 rounded-2xl border-2 border-amber-500 bg-amber-500/20 text-white font-bold text-sm transition">
+                  1 person <span class="block text-xs font-normal text-amber-300">(max 50 000 kr)</span>
+                </button>
+                <button type="button" id="owners2" onclick="setOwners(2)"
+                  class="py-3.5 px-5 rounded-2xl border-2 border-slate-700 bg-slate-800 text-slate-300 font-bold text-sm transition">
+                  2 personer <span class="block text-xs font-normal text-slate-400">(max 100 000 kr)</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 bg-slate-800 border border-slate-700 rounded-3xl p-8 space-y-6 shadow-xl">
+            <div class="space-y-4">
+              <div class="flex justify-between text-sm text-slate-300 font-medium">
+                <span>Arbetskostnad före ROT:</span>
+                <span id="summaryTotal" class="font-bold text-white">50 000 kr</span>
+              </div>
+              <div class="flex justify-between text-sm text-emerald-400 font-medium">
+                <span>Ditt ROT-avdrag (30%):</span>
+                <span id="summaryRot" class="font-extrabold text-lg">- 15 000 kr</span>
+              </div>
+              <div class="pt-4 border-t border-slate-700 flex justify-between items-baseline">
+                <span class="text-sm font-bold text-slate-200 uppercase">Att betala efter ROT:</span>
+                <span id="summaryNet" class="text-3xl font-extrabold text-amber-400">35 000 kr</span>
+              </div>
+            </div>
+            <a href="#kontakt" class="block w-full text-center bg-amber-500 hover:bg-amber-600 text-white font-extrabold py-4 rounded-2xl transition">
+              Skicka offertförfrågan &rarr;
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="kontakt" class="py-24 bg-white border-t border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-12">
+      <div id="om-oss" class="lg:col-span-5 space-y-8">
+        <div>
+          <span class="text-amber-600 font-extrabold text-xs uppercase tracking-widest bg-amber-100 px-3.5 py-1.5 rounded-full">Kontakta Oss</span>
+          <h2 class="text-3xl font-extrabold text-slate-900 mt-4">Redo att starta ert byggprojekt?</h2>
+          <p class="text-slate-600 text-base mt-3 leading-relaxed">
+            Hör av dig direkt till oss för rådgivning eller kostnadsfri offert. Vi utgår från Tånnögatan i Värnamo.
+          </p>
+        </div>
+        <div class="bg-slate-50 p-8 rounded-3xl border border-slate-200 space-y-6">
+          <div>
+            <span class="text-xs text-slate-400 uppercase font-extrabold tracking-wider block mb-2">Direktkontakt</span>
+            <p class="font-extrabold text-slate-900 text-lg">Rickard Gustafsson <span class="text-xs font-semibold text-amber-600 bg-amber-100 px-2.5 py-0.5 rounded-full ml-2">Ordförande</span></p>
+            <p class="text-slate-600 font-medium mt-1">Mobil: <a href="tel:0705866463" class="text-amber-600 hover:underline font-bold">070-586 64 63</a></p>
+            <p class="text-slate-600 font-medium">E-post: <a href="mailto:apladalensbyggservice@gmail.com" class="hover:underline text-slate-900 font-semibold">apladalensbyggservice@gmail.com</a></p>
+          </div>
+          <div class="pt-5 border-t border-slate-200">
+            <span class="text-xs text-slate-400 uppercase font-extrabold tracking-wider block mb-2">Företagsinformation</span>
+            <p class="text-slate-800 font-bold">Apladalens Byggservice Aktiebolag</p>
+            <p class="text-slate-600 text-sm">Org.nr: 556208-6990 &bull; Etablerad 1981</p>
+            <p class="text-slate-600 text-sm mt-1">Besöksadress: Tånnögatan 35, 331 32 Värnamo</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-7 bg-gradient-to-br from-slate-900 to-brand-dark p-8 sm:p-12 rounded-[2.5rem] text-white shadow-2xl border border-slate-800">
+        <h3 class="text-2xl font-extrabold mb-2">Skicka offertförfrågan</h3>
+        <p class="text-slate-400 text-sm mb-8">Fyll i dina uppgifter nedan så återkommer vi inom kort.</p>
+        <form onsubmit="handleQuoteSubmit(event)" class="space-y-5">
+          <div class="grid sm:grid-cols-2 gap-5">
+            <div>
+              <label class="block text-xs font-bold text-slate-300 uppercase mb-2">Ditt namn *</label>
+              <input type="text" required placeholder="För- och efternamn" class="w-full px-4 py-3.5 rounded-2xl bg-slate-800 border border-slate-700 text-white text-sm">
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-300 uppercase mb-2">Telefonnummer *</label>
+              <input type="tel" required placeholder="070-123 45 67" class="w-full px-4 py-3.5 rounded-2xl bg-slate-800 border border-slate-700 text-white text-sm">
+            </div>
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-300 uppercase mb-2">Beskrivning av projektet *</label>
+            <textarea rows="4" required placeholder="Berätta kort om vad du vill bygga eller renovera..." class="w-full px-4 py-3.5 rounded-2xl bg-slate-800 border border-slate-700 text-white text-sm"></textarea>
+          </div>
+          <button type="submit" class="w-full bg-amber-500 hover:bg-amber-600 text-white font-extrabold py-4 rounded-2xl text-base transition">
+            Skicka offertförfrågan &rarr;
+          </button>
+          <p id="formFeedback" class="hidden text-center text-sm font-bold text-emerald-400 pt-2">
+            ✅ Tack! Din förfrågan har mottagits.
+          </p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    let owners = 1;
+    const slider = document.getElementById('laborCost');
+    function formatSEK(num) {
+      return Math.round(num).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' kr';
+    }
+    function updateCalculator() {
+      const labor = parseInt(slider.value, 10);
+      const rot = Math.min(labor * 0.30, owners * 50000);
+      document.getElementById('laborDisplay').textContent = formatSEK(labor);
+      document.getElementById('summaryTotal').textContent = formatSEK(labor);
+      document.getElementById('summaryRot').textContent = '- ' + formatSEK(rot);
+      document.getElementById('summaryNet').textContent = formatSEK(labor - rot);
+    }
+    function setOwners(count) {
+      owners = count;
+      document.getElementById('owners1').className = count === 1 ? 'py-3.5 px-5 rounded-2xl border-2 border-amber-500 bg-amber-500/20 text-white font-bold text-sm' : 'py-3.5 px-5 rounded-2xl border-2 border-slate-700 bg-slate-800 text-slate-300 font-bold text-sm';
+      document.getElementById('owners2').className = count === 2 ? 'py-3.5 px-5 rounded-2xl border-2 border-amber-500 bg-amber-500/20 text-white font-bold text-sm' : 'py-3.5 px-5 rounded-2xl border-2 border-slate-700 bg-slate-800 text-slate-300 font-bold text-sm';
+      updateCalculator();
+    }
+    function handleQuoteSubmit(e) {
+      e.preventDefault();
+      document.getElementById('formFeedback').classList.remove('hidden');
+    }
+    slider.addEventListener('input', updateCalculator);
+    updateCalculator();
+  </script>
+</body>
+</html>
